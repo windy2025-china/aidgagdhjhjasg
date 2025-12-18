@@ -1,0 +1,5 @@
+{
+  "name": "ArtFlow - AI 风格迁移",
+  "description": "利用 AI 将您的照片转化为艺术杰作。支持油画、赛博朋克、动漫、水墨画等多种风格。",
+  "requestFramePermissions": []
+}
